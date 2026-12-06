@@ -86,7 +86,7 @@
   function iniciar() {
     if (window.TG_APPS) return construir(window.TG_APPS);
     var s = document.createElement('script');
-    s.src = base + 'apps.js';
+    var d = new Date(); s.src = base + 'apps.js?d=' + d.getFullYear() + (d.getMonth() + 1) + d.getDate();
     s.onload = function () { construir(window.TG_APPS || []); };
     s.onerror = function () { construir([]); };
     document.head.appendChild(s);
