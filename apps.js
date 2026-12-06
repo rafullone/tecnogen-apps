@@ -9,12 +9,12 @@
 window.TG_APPS = [
   {
     k: 'ms', cls: 'd-ms', name: 'MScope Lab',
-    tabs: ['Toros', 'Colectas', 'Evaluación', 'Tanques y stock', 'Informes', 'Configuración'],
-    url: 'https://script.google.com/macros/s/AKfycbx4LZ_HxXk0YlrHs3W057KJR7gJuR-E1PI3y_5LVIvqJJMM9ijjAGW7MIjJRBwXP-Y/exec'
+    tabs: ['Inicio', 'Reproductores', 'Colectas', 'Laboratorio', 'Procesamiento', 'Calidad seminal', 'Tanques y stock', 'Carga', 'Propietarios', 'Informes', 'Datos y Drive', 'Configuración'],
+    url: 'https://mscope-lab.pages.dev'
   },
   {
     k: 'ro', cls: 'd-ro', name: 'Registro de Rodeo',
-    tabs: ['Rodeo', 'Manga', 'Servicios', 'Carga', 'Actividad'],
+    tabs: ['Buscar y ficha', 'Mapas', 'Manga', 'Servicios', 'Nacimientos', 'Rodeo', 'Revisión planillas', 'Carga', 'Actividad'],
     url: 'https://registro-rodeo.pages.dev'
   },
   {
