@@ -20,6 +20,6 @@ window.TG_APPS = [
   {
     k: 'ad', cls: 'd-ad', name: 'Administración',
     tabs: ['Resumen', 'Gastos e ingresos', 'Flujo de caja', 'Guías y hacienda', 'Personal', 'Tareas', 'Ajustes'],
-    url: ''
+    url: 'https://administracion-tecnogen.pages.dev'
   }
 ];
